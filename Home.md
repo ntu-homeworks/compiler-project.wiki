@@ -31,3 +31,6 @@ run: test1
 clean:
         rm -rf test1.ll test1.1.ll test1.s test1
 ```
+
+## Expected Result
+![](http://i.imgur.com/iHnuryw.png)
