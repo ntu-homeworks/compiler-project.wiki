@@ -7,6 +7,11 @@ $ mkdir build && cd build
 $ cmake -DCMAKE_BUILD_TYPE=Release -DLLVM_ENABLE_ASSERTIONS=On -DLLVM_TARGETS_TO_BUILD=X86 ..
 $ taskset -c 0-11 make -j24 llc
 ```
+3. Modify the **Makefile** is the test1 suit
+4. make the test suit, some information will be dumped here.
+```bash
+$ make 'LLC=<Build-Dir>/bin/llc -x86-call-spill-eli -stats -debug -debug-only=x86-eliminate-call-spill' clean all
+```
 
 ## The Makefile in test1 suit
 ```make
