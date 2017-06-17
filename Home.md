@@ -36,4 +36,8 @@ clean:
 ```
 
 ## Expected Result
+Debug info & statistic
 ![](http://i.imgur.com/iHnuryw.png)
+
+Pin tool
+![](http://i.imgur.com/FEZ1LNc.png)
